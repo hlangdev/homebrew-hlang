@@ -11,7 +11,8 @@ class DoomH < Formula
   end
 
   resource "hllibs" do
-    url "https://github.com/hlangdev/hllibs.git", branch: "main"
+    url "https://github.com/hlangdev/hllibs/archive/refs/tags/v0.5.0.tar.gz"
+    sha256 "09340f11081546ea81580d25662274ab268dfc4afb4e63bffcbc117cff9e17ee"
   end
 
   def install
@@ -46,7 +47,7 @@ class DoomH < Formula
           <key>CFBundleDisplayName</key>
           <string>doom-h</string>
           <key>CFBundleIdentifier</key>
-          <string>io.github.buntatoes.doom-h</string>
+          <string>io.github.hlangdev.doom-h</string>
           <key>CFBundleVersion</key>
           <string>0.1.0</string>
           <key>CFBundleShortVersionString</key>

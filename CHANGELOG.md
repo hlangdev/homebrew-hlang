@@ -5,6 +5,7 @@ All notable changes to `homebrew-hlang` are documented in this file.
 ## [Unreleased]
 
 ### Added
+- Added `Formula/shunt.rb` (`v0.1.0`, `MIT`) staging `hllibs v0.5.0`, installing `shunt` and `shunt-cli`, and verifying fixture generation/verification plus headless PPM rendering.
 - Added `Formula/doom-h.rb` (`--HEAD`, Linux and macOS) staging `hllibs` `main`, registering desktop launchers on Linux, building `doom-h.app` on macOS, and verifying with `doom-h --demo --no-audio --headless-dump`.
 - Added `Formula/hbench.rb` (`--HEAD`, Linux and macOS) staging `hllibs v0.4.2`, building `hlbench` and `hlbench-gui`, installing `benchmarks/` into `pkgshare`, registering `hlbench-gui.desktop` / `hlbench-gui.app`, and verifying CLI + headless rendering.
 - Added `ruby -c Formula/*.rb` syntax verification and expanded `brew audit --formula` coverage in `.github/workflows/ci.yml`.
@@ -16,10 +17,10 @@ All notable changes to `homebrew-hlang` are documented in this file.
 - GitHub Actions workflow (`.github/workflows/ci.yml`) to verify `brew install --build-from-source` and `brew test` on Linux.
 
 ### Changed
-- Migrated tap references from `buntatoes/tap` (`buntatoes/homebrew-tap`) to `hlangdev/hlang` (`hlangdev/homebrew-hlang`) across all formulas, `.github/workflows/ci.yml`, and `README.md`, moving `h-lang`, `hbench`, and `hllibs` URLs to `github.com/hlangdev/...` while keeping `shade`, `cinderboot`, and `doom-h` pointed at `github.com/buntatoes/...`.
+- Migrated tap references from `buntatoes/tap` (`buntatoes/homebrew-tap`) to `hlangdev/hlang` (`hlangdev/homebrew-hlang`) across all formulas, `.github/workflows/ci.yml`, and `README.md`, moving `h-lang`, `hbench`, and `hllibs` URLs to `github.com/hlangdev/...` (and `doom-h` now points to `github.com/hlangdev/doom-h`) while keeping `shade` and `cinderboot` pointed at `github.com/buntatoes/...`.
 - Updated `Formula/h-lang.rb` from `v0.4.2` to `v0.5.0`.
 - Updated `Formula/hbench.rb` to tagged release `v0.3.0` with `hllibs v0.5.0` and `io.github.hlangdev.hbench` macOS bundle metadata.
-- Updated `Formula/shade.rb` (`hllibs v0.4.2`) and `Formula/doom-h.rb` (`hllibs` `main`) to pull `hllibs` from `hlangdev/hllibs` and depend on `hlangdev/hlang/h-lang`.
-- Updated `Formula/shade.rb` to `v0.1.2`.
+- Updated `Formula/shade.rb` (`hllibs v0.4.2`) and `Formula/doom-h.rb` (pinned `hllibs v0.5.0`, `io.github.hlangdev.doom-h` bundle identifier) to pull `hllibs` from `hlangdev/hllibs` and depend on `hlangdev/hlang/h-lang`.
+- Updated `Formula/shade.rb` to `v0.1.2` (`BSD-3-Clause` license and updated checksum).
 - Updated `Formula/shade.rb` to `v0.1.1`.
 - Updated `Formula/h-lang.rb` from `v0.3.2` to `v0.4.2` and removed the Linux-only restriction so H installs on both macOS and Linux via Homebrew.
