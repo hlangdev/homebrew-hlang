@@ -1,5 +1,5 @@
 class DoomH < Formula
-  desc "Clean-room 2.5D WAD/BSP first-person engine written in H"
+  desc "Independent 2.5D WAD/BSP first-person engine written in H"
   homepage "https://github.com/hlangdev/doom-h"
   license "PolyForm-Noncommercial-1.0.0"
   head "https://github.com/hlangdev/doom-h.git", branch: "main"

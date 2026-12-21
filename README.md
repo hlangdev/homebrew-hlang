@@ -34,7 +34,7 @@ brew install --HEAD hlangdev/hlang/h-lang
 | `shunt` | Linux, macOS | Automotive and battery-lab ASAM MDF4/MDF4.3 + CAN DBC viewer, logger, and CLI | `brew install hlangdev/hlang/shunt` |
 | `shade` | Linux | Native terminal emulator written in H | `brew install hlangdev/hlang/shade` |
 | `cinderboot` | Linux | Bootable USB creator written in H | `brew install --HEAD hlangdev/hlang/cinderboot` |
-| `doom-h` | Linux, macOS | Clean-room WAD/BSP first-person engine written in H | `brew install --HEAD hlangdev/hlang/doom-h` |
+| `doom-h` | Linux, macOS | Independent WAD/BSP first-person engine written in H | `brew install --HEAD hlangdev/hlang/doom-h` |
 
 ## Desktop Integration
 
