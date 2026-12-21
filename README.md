@@ -34,15 +34,14 @@ brew install --HEAD hlangdev/hlang/h-lang
 | `hbench` | Linux, macOS | Cross-language synthetic benchmark suite (`hlbench` and `hlbench-gui`) | `brew install hlangdev/hlang/hbench` |
 | `shunt` | Linux, macOS | Automotive and battery-lab ASAM MDF4/MDF4.3 + CAN DBC viewer, logger, and CLI | `brew install hlangdev/hlang/shunt` |
 | `shade` | Linux | Native terminal emulator written in H | `brew install hlangdev/hlang/shade` |
-| `cinderboot` | Linux | Bootable USB creator written in H | `brew install --HEAD hlangdev/hlang/cinderboot` |
 | `doom-h` | Linux, macOS | Independent WAD/BSP first-person engine written in H | `brew install --HEAD hlangdev/hlang/doom-h` |
 
 ## Desktop Integration
 
-- **Linux:** `hbench`, `shade`, `cinderboot`, and `doom-h` install `.desktop` launchers and icons into `${XDG_DATA_HOME:-$HOME/.local/share}/applications` and `icons/hicolor` during `post_install` in addition to Homebrew's `share/` directory. If the user data directory is not writable, Homebrew prints a warning and leaves the files under `$(brew --prefix)/share`.
+- **Linux:** `hbench`, `shade`, and `doom-h` install `.desktop` launchers and icons into `${XDG_DATA_HOME:-$HOME/.local/share}/applications` and `icons/hicolor` during `post_install` in addition to Homebrew's `share/` directory. If the user data directory is not writable, Homebrew prints a warning and leaves the files under `$(brew --prefix)/share`.
 - **macOS:** `hbench` and `doom-h` build `.app` bundles (`hlbench-gui.app` and `doom-h.app`) inside their Homebrew prefix and link them into `~/Applications` during `post_install`.
 
 ## Notes
 
-- `h-lang`, `hbench`, `shunt`, and `doom-h` support Linux (`x86_64`) and macOS (`arm64` and `x86_64`). `shade` and `cinderboot` target Linux.
+- `h-lang`, `hbench`, `shunt`, and `doom-h` support Linux (`x86_64`) and macOS (`arm64` and `x86_64`). `shade` targets Linux.
 - Building `h-lang` from source runs the C bootstrap seed (`scripts/bootstrap.sh`) using Homebrew's `llvm` and `gcc` formulas.

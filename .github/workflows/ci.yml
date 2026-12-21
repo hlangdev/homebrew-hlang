@@ -27,7 +27,6 @@ jobs:
           brew audit --formula \
             hlangdev/hlang/h-lang \
             hlangdev/hlang/shade \
-            hlangdev/hlang/cinderboot \
             hlangdev/hlang/doom-h \
             hlangdev/hlang/hbench || true
           brew install --verbose --build-from-source hlangdev/hlang/h-lang
