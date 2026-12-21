@@ -13,9 +13,10 @@ brew tap hlangdev/hlang
 brew install h-lang
 ```
 
-Or install directly in one command:
+Or install directly in one command (run `brew trust hlangdev/hlang` first on Homebrew versions that enforce tap trust):
 
 ```bash
+brew trust hlangdev/hlang
 brew install hlangdev/hlang/h-lang
 ```
 
