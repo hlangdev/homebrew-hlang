@@ -1,47 +1,51 @@
-# hlangdev/homebrew-hlang
+<p align="center">
+  <img src="logo.png" alt="H Ecosystem Homebrew Tap" width="112" />
+</p>
 
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+<h1 align="center">hlangdev/homebrew-hlang</h1>
 
-Homebrew tap for the [H programming language](https://h-lang.dev) (`h-lang`) and companion tools on Linux and macOS.
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-blue.svg" alt="License: Apache-2.0" /></a>
+</p>
+
+Official Homebrew tap for the [H programming language](https://h-lang.dev) ecosystem on Linux and macOS.
 
 ## Usage
 
-Tap the repository and install H:
+Tap the repository and list available formulas:
 
 ```bash
 brew tap hlangdev/hlang
-brew install h-lang
+brew search hlangdev/hlang
 ```
 
-Or install directly in one command (run `brew trust hlangdev/hlang` first on Homebrew versions that enforce tap trust):
+Install any formula from the tap (run `brew trust hlangdev/hlang` first on Homebrew versions that enforce tap trust):
 
 ```bash
 brew trust hlangdev/hlang
-brew install hlangdev/hlang/h-lang
+brew install hlangdev/hlang/<formula>
 ```
 
-To install from the latest `main` branch instead of a tagged release:
+For example:
 
 ```bash
-brew install --HEAD hlangdev/hlang/h-lang
+brew install hlangdev/hlang/h-lang
+brew install hlangdev/hlang/hv-lang
 ```
 
-## Formulas
+To build a formula from its `main` branch instead of a tagged release:
 
-| Formula | Platform | Description | Install |
-| --- | --- | --- | --- |
-| `h-lang` | Linux, macOS | H compiler, runtime, and toolchain | `brew install hlangdev/hlang/h-lang` |
-| `hbench` | Linux, macOS | Cross-language synthetic benchmark suite (`hlbench` and `hlbench-gui`) | `brew install hlangdev/hlang/hbench` |
-| `shunt` | Linux, macOS | Automotive and battery-lab ASAM MDF4/MDF4.3 + CAN DBC viewer, logger, and CLI | `brew install hlangdev/hlang/shunt` |
-| `shade` | Linux | Native terminal emulator written in H | `brew install hlangdev/hlang/shade` |
-| `doom-h` | Linux, macOS | Independent WAD/BSP first-person engine written in H | `brew install --HEAD hlangdev/hlang/doom-h` |
+```bash
+brew install --HEAD hlangdev/hlang/<formula>
+```
 
-## Desktop Integration
+## Formulas & History
 
-- **Linux:** `hbench`, `shade`, and `doom-h` install `.desktop` launchers and icons into `${XDG_DATA_HOME:-$HOME/.local/share}/applications` and `icons/hicolor` during `post_install` in addition to Homebrew's `share/` directory. If the user data directory is not writable, Homebrew prints a warning and leaves the files under `$(brew --prefix)/share`.
-- **macOS:** `hbench` and `doom-h` build `.app` bundles (`hlbench-gui.app` and `doom-h.app`) inside their Homebrew prefix and link them into `~/Applications` during `post_install`.
+- Browse all available formulas in [Formula/](Formula/).
+- See [CHANGELOG.md](CHANGELOG.md) for formula additions, version bumps, and tap updates.
 
-## Notes
+## Desktop & Platform Notes
 
-- `h-lang`, `hbench`, `shunt`, and `doom-h` support Linux (`x86_64`) and macOS (`arm64` and `x86_64`). `shade` targets Linux.
-- Building `h-lang` from source runs the C bootstrap seed (`scripts/bootstrap.sh`) using Homebrew's `llvm` and `gcc` formulas.
+- Formulas target Linux (`x86_64`) and macOS (`arm64` / `x86_64`); see each individual file in [Formula/](Formula/) for per-formula platform support and dependencies.
+- GUI formulas automatically register `.desktop` launchers and icons under `${XDG_DATA_HOME:-$HOME/.local/share}` on Linux and `.app` bundles linked into `~/Applications` on macOS during `post_install`.
+- Building `h-lang` from source bootstraps via Homebrew's `llvm` and `gcc` formulas.
