@@ -26,11 +26,14 @@ jobs:
           brew trust hlangdev/hlang
           brew audit --formula \
             hlangdev/hlang/h-lang \
+            hlangdev/hlang/hv-lang \
             hlangdev/hlang/shade \
             hlangdev/hlang/doom-h \
             hlangdev/hlang/hbench || true
           brew install --verbose --build-from-source hlangdev/hlang/h-lang
           brew test --verbose hlangdev/hlang/h-lang
+          brew install --verbose --build-from-source hlangdev/hlang/hv-lang
+          brew test --verbose hlangdev/hlang/hv-lang
           brew install --verbose --build-from-source hlangdev/hlang/shade
           brew test --verbose hlangdev/hlang/shade
 
@@ -54,7 +57,10 @@ jobs:
           brew trust hlangdev/hlang
           brew audit --formula \
             hlangdev/hlang/h-lang \
+            hlangdev/hlang/hv-lang \
             hlangdev/hlang/doom-h \
             hlangdev/hlang/hbench || true
           brew install --verbose --build-from-source hlangdev/hlang/h-lang
           brew test --verbose hlangdev/hlang/h-lang
+          brew install --verbose --build-from-source hlangdev/hlang/hv-lang
+          brew test --verbose hlangdev/hlang/hv-lang

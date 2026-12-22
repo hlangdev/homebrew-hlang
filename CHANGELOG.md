@@ -5,6 +5,7 @@ All notable changes to `homebrew-hlang` are documented in this file.
 ## [Unreleased]
 
 ### Added
+- Added `Formula/hv-lang.rb` (`v0.0.1`, `Apache-2.0`) installing `hvc` and `share/hv-lang` on Linux and macOS, verifying `hvc --version`, `hvc check`, `hvc build --attest`, and `hvc inspect-bc`.
 - Added `Formula/shunt.rb` (`v0.1.0`, `MIT`) staging `hllibs v0.5.0`, installing `shunt` and `shunt-cli`, and verifying fixture generation/verification plus headless PPM rendering.
 - Added `Formula/doom-h.rb` (`--HEAD`, Linux and macOS) staging `hllibs` `main`, registering desktop launchers on Linux, building `doom-h.app` on macOS, and verifying with `doom-h --demo --no-audio --headless-dump`.
 - Added `Formula/hbench.rb` (`--HEAD`, Linux and macOS) staging `hllibs v0.4.2`, building `hlbench` and `hlbench-gui`, installing `benchmarks/` into `pkgshare`, registering `hlbench-gui.desktop` / `hlbench-gui.app`, and verifying CLI + headless rendering.
