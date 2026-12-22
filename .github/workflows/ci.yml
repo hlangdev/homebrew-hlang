@@ -28,7 +28,7 @@ jobs:
             hlangdev/hlang/h-lang \
             hlangdev/hlang/hv-lang \
             hlangdev/hlang/shade \
-            hlangdev/hlang/doom-h \
+            hlangdev/hlang/redoubt \
             hlangdev/hlang/hbench || true
           brew install --verbose --build-from-source hlangdev/hlang/h-lang
           brew test --verbose hlangdev/hlang/h-lang
@@ -58,7 +58,7 @@ jobs:
           brew audit --formula \
             hlangdev/hlang/h-lang \
             hlangdev/hlang/hv-lang \
-            hlangdev/hlang/doom-h \
+            hlangdev/hlang/redoubt \
             hlangdev/hlang/hbench || true
           brew install --verbose --build-from-source hlangdev/hlang/h-lang
           brew test --verbose hlangdev/hlang/h-lang

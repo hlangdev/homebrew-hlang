@@ -1,8 +1,8 @@
-class DoomH < Formula
+class Redoubt < Formula
   desc "Independent 2.5D WAD/BSP first-person engine written in H"
-  homepage "https://github.com/hlangdev/doom-h"
-  license "PolyForm-Noncommercial-1.0.0"
-  head "https://github.com/hlangdev/doom-h.git", branch: "main"
+  homepage "https://github.com/hlangdev/redoubt"
+  license "BSD-3-Clause"
+  head "https://github.com/hlangdev/redoubt.git", branch: "main"
 
   depends_on "hlangdev/hlang/h-lang" => :build
 
@@ -24,14 +24,14 @@ class DoomH < Formula
 
     mkdir_p "build"
     h_lang = Formula["hlangdev/hlang/h-lang"]
-    system h_lang.opt_bin/"hlc", "build", "--offline", "-O2", "-I", "src", "-o", "build/doom-h"
+    system h_lang.opt_bin/"hlc", "build", "--offline", "-O2", "-I", "src", "-o", "build/redoubt"
 
-    bin.install "build/doom-h"
-    (share/"applications").install "assets/doom-h.desktop"
-    (share/"icons/hicolor/scalable/apps").install "assets/doom-h.svg"
+    bin.install "build/redoubt"
+    (share/"applications").install "assets/redoubt.desktop"
+    (share/"icons/hicolor/scalable/apps").install "assets/redoubt.svg"
 
     if OS.mac?
-      app_bundle = prefix/"doom-h.app"
+      app_bundle = prefix/"redoubt.app"
       macos_dir = app_bundle/"Contents/MacOS"
       resources_dir = app_bundle/"Contents/Resources"
       macos_dir.mkpath
@@ -43,17 +43,17 @@ class DoomH < Formula
         <plist version="1.0">
         <dict>
           <key>CFBundleName</key>
-          <string>doom-h</string>
+          <string>redoubt</string>
           <key>CFBundleDisplayName</key>
-          <string>doom-h</string>
+          <string>redoubt</string>
           <key>CFBundleIdentifier</key>
-          <string>io.github.hlangdev.doom-h</string>
+          <string>io.github.hlangdev.redoubt</string>
           <key>CFBundleVersion</key>
           <string>0.1.0</string>
           <key>CFBundleShortVersionString</key>
           <string>0.1.0</string>
           <key>CFBundleExecutable</key>
-          <string>doom-h</string>
+          <string>redoubt</string>
           <key>CFBundlePackageType</key>
           <string>APPL</string>
           <key>LSApplicationCategoryType</key>
@@ -64,13 +64,13 @@ class DoomH < Formula
         </plist>
       XML
 
-      launcher = macos_dir/"doom-h"
+      launcher = macos_dir/"redoubt"
       launcher.write <<~SH
         #!/bin/sh
-        exec "#{opt_bin}/doom-h" "$@"
+        exec "#{opt_bin}/redoubt" "$@"
       SH
       chmod 0755, launcher
-      cp "assets/doom-h.svg", resources_dir/"doom-h.svg"
+      cp "assets/redoubt.svg", resources_dir/"redoubt.svg"
     end
   end
 
@@ -88,31 +88,31 @@ class DoomH < Formula
         apps_dir.mkpath
         icons_dir.mkpath
 
-        exec_path = "#{opt_bin}/doom-h"
-        desktop = (share/"applications/doom-h.desktop").read
+        exec_path = "#{opt_bin}/redoubt"
+        desktop = (share/"applications/redoubt.desktop").read
         desktop = if desktop.match?(/^TryExec=/)
           desktop.gsub(/^TryExec=.*$/) { "TryExec=#{exec_path}" }
                  .gsub(/^Exec=.*$/) { "Exec=#{exec_path}" }
         else
           desktop.gsub(/^Exec=.*$/) { "TryExec=#{exec_path}\nExec=#{exec_path}" }
         end
-        (apps_dir/"doom-h.desktop").write(desktop)
-        cp share/"icons/hicolor/scalable/apps/doom-h.svg", icons_dir/"doom-h.svg"
+        (apps_dir/"redoubt.desktop").write(desktop)
+        cp share/"icons/hicolor/scalable/apps/redoubt.svg", icons_dir/"redoubt.svg"
 
         quiet_system "update-desktop-database", apps_dir.to_s if which("update-desktop-database")
         quiet_system "gtk-update-icon-cache", "-f", "-t", icon_theme_dir.to_s if which("gtk-update-icon-cache")
       rescue SystemCallError, ArgumentError => e
-        opoo "Could not register doom-h desktop launcher#{data_home ? " in #{data_home}" : ""}: #{e.message}"
+        opoo "Could not register redoubt desktop launcher#{data_home ? " in #{data_home}" : ""}: #{e.message}"
       end
     elsif OS.mac?
       begin
         apps_dir = Pathname.new("#{Dir.home}/Applications")
         apps_dir.mkpath
-        target = apps_dir/"doom-h.app"
+        target = apps_dir/"redoubt.app"
         target.delete if target.symlink?
-        ln_s opt_prefix/"doom-h.app", target unless target.exist?
+        ln_s opt_prefix/"redoubt.app", target unless target.exist?
       rescue SystemCallError, ArgumentError => e
-        opoo "Could not link #{opt_prefix}/doom-h.app into ~/Applications: #{e.message}"
+        opoo "Could not link #{opt_prefix}/redoubt.app into ~/Applications: #{e.message}"
       end
     end
   end
@@ -123,14 +123,14 @@ class DoomH < Formula
     <<~EOS
       If the macOS app bundle was not linked automatically into ~/Applications, run:
         mkdir -p ~/Applications
-        ln -sfn #{opt_prefix}/doom-h.app ~/Applications/doom-h.app
+        ln -sfn #{opt_prefix}/redoubt.app ~/Applications/redoubt.app
     EOS
   end
 
   test do
-    assert_match "doom-h", shell_output("#{bin}/doom-h --version")
-    output = shell_output("#{bin}/doom-h --demo --no-audio --headless-dump #{testpath}/frame.ppm --tics 1")
-    assert_match "doom-h: dumped", output
+    assert_match "redoubt", shell_output("#{bin}/redoubt --version")
+    output = shell_output("#{bin}/redoubt --demo --no-audio --headless-dump #{testpath}/frame.ppm --tics 1")
+    assert_match "redoubt: dumped", output
     assert_predicate testpath/"frame.ppm", :exist?
     assert_predicate testpath/"frame.ppm", :size?
   end
