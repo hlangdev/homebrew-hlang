@@ -18,6 +18,7 @@ All notable changes to `homebrew-hlang` are documented in this file.
 - GitHub Actions workflow (`.github/workflows/ci.yml`) to verify `brew install --build-from-source` and `brew test` on Linux.
 
 ### Changed
+- Updated `Formula/h-lang.rb` to `v0.5.3`, `Formula/hv-lang.rb` to `v0.0.4`, `Formula/hbench.rb` to `v0.5.0`, and `Formula/shade.rb` to `v0.1.3`.
 - Renamed `Formula/doom-h.rb` to `Formula/redoubt.rb` (`BSD-3-Clause`, `https://github.com/hlangdev/redoubt`, `io.github.hlangdev.redoubt`) and updated `.github/workflows/ci.yml`.
 - Migrated tap references from `buntatoes/tap` (`buntatoes/homebrew-tap`) to `hlangdev/hlang` (`hlangdev/homebrew-hlang`) across all formulas, `.github/workflows/ci.yml`, and `README.md`, moving `h-lang`, `hbench`, and `hllibs` URLs to `github.com/hlangdev/...` (and `doom-h` now points to `github.com/hlangdev/doom-h`) while keeping `shade` and `cinderboot` pointed at `github.com/buntatoes/...`.
 - Updated `Formula/h-lang.rb` from `v0.4.2` to `v0.5.0`.

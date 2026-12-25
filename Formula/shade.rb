@@ -1,8 +1,8 @@
 class Shade < Formula
   desc "Fast native terminal emulator written in H"
   homepage "https://github.com/buntatoes/shade"
-  url "https://github.com/buntatoes/shade/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "294e0200950e7fad4c58317fb902c0fc9ddb83072ad12f169f9d7055ba10a19d"
+  url "https://github.com/buntatoes/shade/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "947222053cd5b74e82df132e21884b834ae74da06c70ae9d906a0bd55f50f1ea"
   license "BSD-3-Clause"
   head "https://github.com/buntatoes/shade.git", branch: "main"
 
