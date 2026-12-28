@@ -1,9 +1,9 @@
 class Shunt < Formula
   desc "Automotive and battery-lab ASAM MDF4/MDF4.3 + CAN DBC viewer, logger, and CLI"
   homepage "https://github.com/buntatoes/shunt"
-  url "https://github.com/buntatoes/shunt/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "56b38234b84d0f2bc913b2304daf23d8c843e5510794e86d9735239662a69f0c"
-  license "MIT"
+  url "https://github.com/buntatoes/shunt/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "56f83fb8c2534948159fa5b029f4417127eeddc2c9e9bb23b87958c4e2e8cff5"
+  license :cannot_represent # LicenseRef-MITNC-1.1 (MIT + No Capture License)
   head "https://github.com/buntatoes/shunt.git", branch: "main"
 
   depends_on "hlangdev/hlang/h-lang" => :build
@@ -13,8 +13,8 @@ class Shunt < Formula
   end
 
   resource "hllibs" do
-    url "https://github.com/hlangdev/hllibs/archive/refs/tags/v0.5.0.tar.gz"
-    sha256 "09340f11081546ea81580d25662274ab268dfc4afb4e63bffcbc117cff9e17ee"
+    url "https://github.com/hlangdev/hllibs/archive/refs/tags/v0.5.5.tar.gz"
+    sha256 "2f86cdf1b8b7de7cb0cf5dda6b0179cc49a29db761e9788a1b9dc42d4f141fbb"
   end
 
   def install
