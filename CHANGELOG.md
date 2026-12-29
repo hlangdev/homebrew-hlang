@@ -1,8 +1,6 @@
 # Changelog
 
-All notable changes to `homebrew-hlang` are documented in this file.
-
-## [Unreleased]
+All notable changes to `homebrew-hlang` are documented in this rolling changelog.
 
 ### Added
 - Added `Formula/hv-lang.rb` (`v0.0.1`, `Apache-2.0`) installing `hvc` and `share/hv-lang` on Linux and macOS, verifying `hvc --version`, `hvc check`, `hvc build --attest`, and `hvc inspect-bc`.
@@ -18,6 +16,7 @@ All notable changes to `homebrew-hlang` are documented in this file.
 - GitHub Actions workflow (`.github/workflows/ci.yml`) to verify `brew install --build-from-source` and `brew test` on Linux.
 
 ### Changed
+- Updated `Formula/h-lang.rb` to `v0.5.4`.
 - Updated `Formula/shunt.rb` to `v0.1.1` (`LicenseRef-MITNC-1.1` via `:cannot_represent`, staging `hllibs v0.5.5`).
 - Updated `Formula/shade.rb` to `v0.1.4` and updated `shade` URLs to `https://github.com/hlangdev/shade`.
 - Updated `Formula/h-lang.rb` to `v0.5.3`, `Formula/hv-lang.rb` to `v0.0.4`, `Formula/hbench.rb` to `v0.5.0`, and `Formula/shade.rb` to `v0.1.3`.
