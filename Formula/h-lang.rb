@@ -1,8 +1,8 @@
 class HLang < Formula
   desc "H programming language compiler, runtime, and toolchain"
   homepage "https://github.com/hlangdev/h-lang"
-  url "https://github.com/hlangdev/h-lang/archive/refs/tags/v0.5.3.tar.gz"
-  sha256 "b6134d50333bde4017cdf610954abb5a0d0dda50dd87e3d98c21495c276dc746"
+  url "https://github.com/hlangdev/h-lang/archive/refs/tags/v0.5.4.tar.gz"
+  sha256 "41c46ab6b1b0a37b260bde831f73343488cfe37c14ee41de781c007e5e112111"
   license "Apache-2.0"
   head "https://github.com/hlangdev/h-lang.git", branch: "main"
 
