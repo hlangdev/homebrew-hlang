@@ -16,6 +16,7 @@ All notable changes to `homebrew-hlang` are documented in this rolling changelog
 - GitHub Actions workflow (`.github/workflows/ci.yml`) to verify `brew install --build-from-source` and `brew test` on Linux.
 
 ### Changed
+- Updated `Formula/hv-lang.rb` to `v0.1.2`.
 - Updated `Formula/h-lang.rb` to `v0.5.4`.
 - Updated `Formula/shunt.rb` to `v0.1.1` (`LicenseRef-MITNC-1.1` via `:cannot_represent`, staging `hllibs v0.5.5`).
 - Updated `Formula/shade.rb` to `v0.1.4` and updated `shade` URLs to `https://github.com/hlangdev/shade`.
