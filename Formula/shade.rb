@@ -1,8 +1,8 @@
 class Shade < Formula
   desc "Fast native terminal emulator written in H"
   homepage "https://github.com/hlangdev/shade"
-  url "https://github.com/hlangdev/shade/archive/refs/tags/v0.1.4.tar.gz"
-  sha256 "4c1705e0131c4ac590d809f0189b9d0058399655c4746a12f9b02e1a9eca49e1"
+  url "https://github.com/hlangdev/shade/archive/refs/tags/v0.1.5.tar.gz"
+  sha256 "6f4a40aacde008ac171701d32fb6c7e03066f44702f04e883465b243b160687c"
   license "BSD-3-Clause"
   head "https://github.com/hlangdev/shade.git", branch: "main"
 
