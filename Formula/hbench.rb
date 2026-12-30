@@ -1,8 +1,8 @@
 class Hbench < Formula
   desc "Cross-language synthetic benchmark suite and Levenshtein explorer"
   homepage "https://langbench.org"
-  url "https://github.com/hlangdev/hbench/archive/refs/tags/v0.6.0.tar.gz"
-  sha256 "115ca6780c6af79ef227a2ef6b3b6e420136cb7d99e28077739e1a9f2a33c6dd"
+  url "https://github.com/hlangdev/hbench/archive/refs/tags/v0.6.1.tar.gz"
+  sha256 "1c463d527177af609d8327d93e67e72ef2c046e0d607500e6a82a17197328932"
   license "BSD-3-Clause"
   head "https://github.com/hlangdev/hbench.git", branch: "main"
 
@@ -25,7 +25,7 @@ class Hbench < Formula
     system "make", "build", "HLC=#{h_lang.opt_bin}/hlc", "HLLIBS_DIR=#{hllibs_dir}"
 
     bin.install "build/hlbench", "build/hlbench-gui"
-    pkgshare.install "benchmarks"
+    pkgshare.install "benchmarks", "conciseness"
     (share/"applications").install "assets/hlbench-gui.desktop"
     (share/"icons/hicolor/scalable/apps").install "assets/hbench.svg"
 
@@ -48,9 +48,9 @@ class Hbench < Formula
           <key>CFBundleIdentifier</key>
           <string>io.github.hlangdev.hbench</string>
           <key>CFBundleVersion</key>
-          <string>0.6.0</string>
+          <string>0.6.1</string>
           <key>CFBundleShortVersionString</key>
-          <string>0.6.0</string>
+          <string>0.6.1</string>
           <key>CFBundleExecutable</key>
           <string>hlbench-gui</string>
           <key>CFBundlePackageType</key>
