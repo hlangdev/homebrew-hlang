@@ -16,6 +16,7 @@ All notable changes to `homebrew-hlang` are documented in this rolling changelog
 - GitHub Actions workflow (`.github/workflows/ci.yml`) to verify `brew install --build-from-source` and `brew test` on Linux.
 
 ### Changed
+- Updated `Formula/hbench.rb` to `v0.6.0` (staging `hllibs v0.5.8` and linking `https://langbench.org`).
 - Updated `Formula/hv-lang.rb` to `v0.1.2`.
 - Updated `Formula/h-lang.rb` to `v0.5.4`.
 - Updated `Formula/shunt.rb` to `v0.1.1` (`LicenseRef-MITNC-1.1` via `:cannot_represent`, staging `hllibs v0.5.5`).

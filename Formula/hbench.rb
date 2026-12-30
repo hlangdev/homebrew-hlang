@@ -1,8 +1,8 @@
 class Hbench < Formula
   desc "Cross-language synthetic benchmark suite and Levenshtein explorer"
-  homepage "https://github.com/hlangdev/hbench"
-  url "https://github.com/hlangdev/hbench/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "1f910aa055b4f9f7db7ba64eb066219ad1ac5535a3f9d1c1a6369a527e4aeb97"
+  homepage "https://langbench.org"
+  url "https://github.com/hlangdev/hbench/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "115ca6780c6af79ef227a2ef6b3b6e420136cb7d99e28077739e1a9f2a33c6dd"
   license "BSD-3-Clause"
   head "https://github.com/hlangdev/hbench.git", branch: "main"
 
@@ -13,8 +13,8 @@ class Hbench < Formula
   end
 
   resource "hllibs" do
-    url "https://github.com/hlangdev/hllibs/archive/refs/tags/v0.5.0.tar.gz"
-    sha256 "09340f11081546ea81580d25662274ab268dfc4afb4e63bffcbc117cff9e17ee"
+    url "https://github.com/hlangdev/hllibs/archive/refs/tags/v0.5.8.tar.gz"
+    sha256 "3b2f4d6eec60749abd9e3c7ab3ec5d5e9986444d5e0ddb0072db6d0d1c23e6ba"
   end
 
   def install
@@ -48,9 +48,9 @@ class Hbench < Formula
           <key>CFBundleIdentifier</key>
           <string>io.github.hlangdev.hbench</string>
           <key>CFBundleVersion</key>
-          <string>0.5.0</string>
+          <string>0.6.0</string>
           <key>CFBundleShortVersionString</key>
-          <string>0.5.0</string>
+          <string>0.6.0</string>
           <key>CFBundleExecutable</key>
           <string>hlbench-gui</string>
           <key>CFBundlePackageType</key>
