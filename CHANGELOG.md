@@ -15,7 +15,11 @@ All notable changes to `homebrew-hlang` are documented in this rolling changelog
 - Initial `Formula/h-lang.rb` formula for H (`v0.3.2`) building from the C bootstrap seed via `scripts/bootstrap.sh` and installing to Homebrew's prefix via `scripts/install.sh`.
 - GitHub Actions workflow (`.github/workflows/ci.yml`) to verify `brew install --build-from-source` and `brew test` on Linux.
 
+### Removed
+- Moved `Formula/shunt.rb` (`buntatoes/shunt`) to the standalone personal tap `buntatoes/homebrew-tap` (`buntatoes/tap`).
+
 ### Changed
+- Updated `Formula/h-lang.rb` to `v0.5.6` (squashed tarball SHA-256).
 - Updated `Formula/hbench.rb` to `v0.6.0` (staging `hllibs v0.5.8` and linking `https://langbench.org`).
 - Updated `Formula/hv-lang.rb` to `v0.1.2`.
 - Updated `Formula/h-lang.rb` to `v0.5.4`.
