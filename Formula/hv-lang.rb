@@ -1,8 +1,8 @@
 class HvLang < Formula
   desc "HV (\"H Vigil\") security-hardened systems dialect of H"
   homepage "https://github.com/hlangdev/hv-lang"
-  url "https://github.com/hlangdev/hv-lang/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "2ec9cd394eeb5d8b82e914f157490a40effb8cc6d1d524e774be7c185496ce26"
+  url "https://github.com/hlangdev/hv-lang/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "1e131af8ef7a469a9ecb3a1b03e441abaf8adff03b915f22aa7ccd84f7dfb5ae"
   license "Apache-2.0"
   head "https://github.com/hlangdev/hv-lang.git", branch: "main"
 
