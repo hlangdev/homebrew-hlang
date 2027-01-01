@@ -1,8 +1,8 @@
 class Hbench < Formula
   desc "Cross-language synthetic benchmark suite and Levenshtein explorer"
   homepage "https://langbench.org"
-  url "https://github.com/hlangdev/hbench/archive/refs/tags/v0.6.4.tar.gz"
-  sha256 "8fe6d411e6243b5628b3fbeb8b860d4c9d82f80f4cf9fc900ab5100212db5b6f"
+  url "https://github.com/hlangdev/hbench/archive/refs/tags/v0.6.5.tar.gz"
+  sha256 "c04321db916db9ad51fb0a402cb77a0134db4558aabfca509b719121e1a86603"
   license "BSD-3-Clause"
   head "https://github.com/hlangdev/hbench.git", branch: "main"
 
@@ -48,9 +48,9 @@ class Hbench < Formula
           <key>CFBundleIdentifier</key>
           <string>io.github.hlangdev.hbench</string>
           <key>CFBundleVersion</key>
-          <string>0.6.4</string>
+          <string>0.6.5</string>
           <key>CFBundleShortVersionString</key>
-          <string>0.6.4</string>
+          <string>0.6.5</string>
           <key>CFBundleExecutable</key>
           <string>hlbench-gui</string>
           <key>CFBundlePackageType</key>
